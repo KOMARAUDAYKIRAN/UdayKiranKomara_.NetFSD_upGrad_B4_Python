@@ -1,3 +1,9 @@
+# Full-stack training
+
+[Try the employee dashboard](https://komaraudaykiran.github.io/UdayKiranKomara_.NetFSD_upGrad_B4_Python/) · [Training source](Batch7_UdayKiranKomara_EmployeeManagementSystem/)
+
+Choose **Explore as demo admin** for fictional records. Refresh to reset. Use sample credentials only.
+
   Day-to-Day Hands-on Practice
  .NET Full Stack Development with Python Training
 
