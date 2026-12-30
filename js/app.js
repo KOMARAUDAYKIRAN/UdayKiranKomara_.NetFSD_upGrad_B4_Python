@@ -93,7 +93,7 @@ $(document).ready(function () {
         );
 
         if (result.success) {
-            $("#loginSection").addClass("d-none");
+            $("#loginSection,#signupSection").addClass("d-none");
             $("#mainNavbar").removeClass("d-none");
             $("#dashboardSection").removeClass("d-none");
 
