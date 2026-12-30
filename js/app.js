@@ -1,5 +1,5 @@
 $(document).ready(function () {
- $('.trial').click(function(){ $('#loginUsername').val(adminSeed.username); $('#loginPassword').val(adminSeed.password); $('#loginForm').trigger('submit');$('#loginPassword').val(''); });
+ $('.trial').click(function(){ $('#showLogin').trigger('click'); $('#loginUsername').val(adminSeed.username); $('#loginPassword').val(adminSeed.password); $('#loginForm').trigger('submit');$('#loginPassword').val(''); });
 
     function loadDashboard() {
         uiService.renderDashboardCards(dashboardService.getSummary());
